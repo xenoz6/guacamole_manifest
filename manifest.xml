@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <!-- Remotes -->
+  <remote name="xenoz6"
+          fetch="https://github.com/xenoz6" />
+  
+  <remote name="crdroid"
+          fetch="https://github.com/crdroidandroid" />
+
+  <!-- Device Trees -->
+  <project path="device/oneplus/guacamole"
+           name="android_device_oneplus_guacamole"
+           remote="xenoz6" />
+
+  <project path="device/oneplus/sm8150-common"
+           name="android_device_oneplus_sm8150-common"
+           remote="xenoz6" />
+
+  <!-- Kernel Tree -->
+  <project path="kernel/oneplus/sm8150"
+           name="android_kernel_oneplus_sm8150"
+           remote="xenoz6" />
+
+  <!-- Vendor Trees -->
+  <project path="vendor/oneplus/guacamole"
+           name="proprietary_vendor_oneplus-guacamole"
+           remote="xenoz6" />
+
+  <project path="vendor/oneplus/sm8150-common"
+           name="proprietary_vendor_oneplus_sm8150-common"
+           remote="xenoz6" />
+
+  <!-- Hardware Tree -->
+  <project path="hardware/oplus"
+           name="android_hardware_oplus"
+           remote="crdroid"
+           revision="16.0-extras-OPlusExtras" />
+
+</manifest>
